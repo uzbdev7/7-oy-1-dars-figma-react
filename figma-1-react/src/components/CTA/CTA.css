@@ -1,0 +1,100 @@
+/* CTA */
+.cta {
+  background-color: var(--blue);
+}
+
+.cta *:focus {
+  outline-color: white;
+}
+
+.cta__container {
+  display: flex;
+  justify-content: center;
+  padding-top: 58px;
+  padding-bottom: 74px;
+}
+
+.cta__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cta__badge {
+  display: inline-block;
+  margin-bottom: 24px;
+  font-size: 13px;
+  line-height: 40px;
+  letter-spacing: 5px;
+  font-weight: 500;
+  color: white;
+}
+
+.cta__title {
+  margin-top: 0;
+  margin-bottom: 36px;
+  text-align: center;
+  color: white;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.1px;
+}
+
+.cta__form-inner {
+  display: flex;
+}
+
+.cta__form-input-wrapper {
+  position: relative;
+  display: flex;
+  width: 300px;
+  height: 100%;
+  flex-direction: column;
+  margin-right: 16px;
+}
+
+.cta__form-input {
+  z-index: 15;
+  min-width: 300px;
+  padding: 12px 20px;
+  padding-right: 52px;
+  border: none;
+  border-radius: 5px;
+  border: 2px solid transparent;
+}
+
+.cta__form-input::placeholder {
+  color: rgba(36, 42, 69, 0.2501);
+  font-size: 14px;
+  line-height: 28px;
+  letter-spacing: 0.25px;
+}
+
+/* VALID-INVALID  */
+.cta__form-input:not(:focus):not(:placeholder-shown):invalid {
+  border-color: var(--red);
+  background-image: url(../img/error-disc.svg);
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+
+.cta__form-input:not(:focus):not(:placeholder-shown):invalid + .cta__form-input-errormsg {
+  display: block;
+}
+
+.cta__form-input-errormsg {
+  display: none;
+  position: absolute;
+  top: calc(100% - 5px);
+  z-index: 10;
+  width: 100%;
+  padding: 6px 12px 4px;
+  font-style: italic;
+  color: white;
+  font-size: 10px;
+  line-height: 12px;
+  font-weight: 500;
+  letter-spacing: 0.25px;
+  background-color: #fa5959;
+  border-radius: 0px 0px 5px 5px;
+}
